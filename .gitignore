@@ -1,0 +1,26 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node / Frontend build
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Vercel
+.vercel
+
+# Local test artifacts
+test_wind.json
+test_results.txt
